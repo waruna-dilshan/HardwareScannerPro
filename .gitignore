@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+
+# PyInstaller build outputs & specs
+build/
+dist/
+*.spec
+*.exe
+
+# Local real scans (keep sample PDFs if they contain no personal data)
+PreService_*.json
+PreService_*.pdf
+PostService_*.pdf
